@@ -73,3 +73,8 @@ If you win you double your bet; if you don't, you lose it.
 Gives the mentioned user the Cylbot Admin role.
 <br>
 <br>
+**;prefix {new prefix}** (aliases: setprefix, botprefix)
+<br>
+Changes the bot prefix to the text specified.
+<br>
+<br>

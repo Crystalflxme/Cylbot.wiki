@@ -68,7 +68,7 @@ If you win you double your bet; if you don't, you lose it.
 <br>
 <br>
 ### Cylbot Admin Commands
-**;botadmin {user}** (alias: coinbet)
+**;botadmin {user}**
 <br>
 Gives the mentioned user the Cylbot Admin role.
 <br>
